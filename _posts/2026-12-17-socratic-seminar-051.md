@@ -52,4 +52,3 @@ title: "Seminário Socrático 051"
 
 * [Goldfish: signer open source e stateless da Alby, que assina via câmera](https://github.com/getAlby/goldfish)
 * [Serecolipringo: avalie os pontos fracos do seu setup de autocustódia](https://github.com/GRIFORTIS/serecolipringo)
-* [BitTool Signer: o QR está correto, mas o pagamento ainda está autorizado?](https://bittool.com/pt-br/signer/)
